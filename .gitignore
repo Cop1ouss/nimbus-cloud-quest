@@ -10,3 +10,5 @@ __pycache__/
 artifact.html
 www/
 !resources/*.png
+!android/**/*.png
+!ios/**/*.png
