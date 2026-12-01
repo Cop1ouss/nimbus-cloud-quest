@@ -1,0 +1,17 @@
+{
+  "name": "nimbus-cloud-quest",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "web": "python3 build.py && node copy-web.mjs",
+    "sync": "npm run web && npx cap sync",
+    "ios": "npm run sync && npx cap open ios",
+    "android": "npm run sync && npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "appId": "io.github.cop1ouss.nimbus",
+  "appName": "Nimbus",
+  "webDir": "www",
+  "backgroundColor": "#303446",
+  "ios": { "contentInset": "never" }
+}

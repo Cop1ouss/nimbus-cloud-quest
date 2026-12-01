@@ -5,7 +5,7 @@
 | 1 Define | Amethyst | Done |
 | 2 Plan | Sapphire | Done |
 | 3 Build | Onyx | Worlds 1–4 done |
-| 4 Ship | Ruby | v39 live on GitHub Pages |
+| 4 Ship | Ruby | v40 live on GitHub Pages; phone app projects ready |
 | 5 Maintain | Emerald | Ongoing |
 
 ## 1 · Define (Amethyst)
@@ -54,6 +54,8 @@
 - [x] v37: AZ-900 Practice Assessment 4 misses (18 questions, 11 duels, 5 cards, flagged weak).
 - [x] v38: AZ-900 Practice Assessment 5 misses and rule check (17 questions, 8 duels, 3 cards, flagged weak) and the practice exam log in Score history.
 - [x] v39: first 80% logged; Practice Assessment 6 misses (10 questions, 7 duels, 2 cards, flagged weak).
+- [x] v40: Capacitor iOS and Android projects, app icon and splash, `npm run ios` / `npm run android`.
+- [ ] Dajoni runs the app in the iOS Simulator (Mac + Xcode) or Android Studio and checks the list in the v40 handback.
 - [ ] Dajoni plays on iPhone and reports anything off.
 
 ## 5 · Maintain (Emerald)

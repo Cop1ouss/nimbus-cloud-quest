@@ -39,6 +39,20 @@ A phone-first study game for my Azure security path: **AZ-900 → SC-900 → AZ-
 2. Tap **Share**, then **Add to Home Screen**.
 3. It opens full screen with its own icon, like an app.
 
+## Phone app (Capacitor)
+
+The same `index.html` also ships as a real iOS and Android app. Capacitor wraps the page in a native app shell; nothing is rewritten.
+
+```bash
+npm install          # once
+npm run ios          # iPhone: needs a Mac with Xcode. Opens the project in Xcode; press Run
+npm run android      # Android: needs Android Studio (Mac, Windows or Linux). Opens it; press Run
+```
+
+Each command rebuilds `index.html`, copies it into `www/`, syncs it into `ios/` and `android/`, then opens the native project. After any content change, run the command again. App icons and splash come from `resources/` (`npx @capacitor/assets generate --ios --android --assetPath resources`).
+
+The app keeps its own progress, separate from Safari and the Claude artifact.
+
 ## Data & privacy
 
 Progress is stored in your browser's `localStorage` on each device. Nothing is sent to a server, and nothing is stored in this repo. To move progress between devices, use **Profile → Tools → Back up progress**, then **Restore backup** on the other device.
@@ -55,6 +69,7 @@ Progress is stored in your browser's `localStorage` on each device. Nothing is s
 | `content/` | Scripts that generate content into `src/data_packs.json`: the Cloud Clash worlds, the SC-900, AZ-104 and SC-500 packs |
 | `tests/` | Playwright checks: regressions, campaign bots for every cert, backup and restore, accessibility, SC-900, AZ-104 and 3D models |
 | `docs/` | PRD, Build Protocol and the game design doc |
+| `ios/`, `android/`, `capacitor.config.json` | The Capacitor phone app projects (generated, then committed) |
 
 ```bash
 python3 build.py                    # rebuild index.html from src/
