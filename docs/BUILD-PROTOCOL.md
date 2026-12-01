@@ -5,7 +5,7 @@
 | 1 Define | Amethyst | Done |
 | 2 Plan | Sapphire | Done |
 | 3 Build | Onyx | Worlds 1–4 done |
-| 4 Ship | Ruby | v38 live on GitHub Pages |
+| 4 Ship | Ruby | v39 live on GitHub Pages |
 | 5 Maintain | Emerald | Ongoing |
 
 ## 1 · Define (Amethyst)
@@ -53,6 +53,7 @@
 - [x] v36: Cloud Clash for SC-900 (12 levels), AZ-104 (15) and SC-500 (12) with per-cert saves; SC-900 checked against Learn and the October 21, 2026 outline.
 - [x] v37: AZ-900 Practice Assessment 4 misses (18 questions, 11 duels, 5 cards, flagged weak).
 - [x] v38: AZ-900 Practice Assessment 5 misses and rule check (17 questions, 8 duels, 3 cards, flagged weak) and the practice exam log in Score history.
+- [x] v39: first 80% logged; Practice Assessment 6 misses (10 questions, 7 duels, 2 cards, flagged weak).
 - [ ] Dajoni plays on iPhone and reports anything off.
 
 ## 5 · Maintain (Emerald)
