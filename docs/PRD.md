@@ -1,6 +1,6 @@
 # PRD — Nimbus: Cloud Clash (Campaign mode)
 
-**Owner:** Dajoni Gomez · **Status:** Full game loop shipped (v40, live on GitHub Pages) · **Updated:** Dec 1, 2026
+**Owner:** Dajoni Gomez · **Status:** Full game loop shipped (v41, live on GitHub Pages) · **Updated:** Dec 7, 2026
 
 ## Problem
 
@@ -156,6 +156,13 @@ Dajoni, on iPhone (commute, breaks) and desktop. Later: other AZ-900 learners.
 - App icon and splash generated from the Hex prompt logo (`resources/`).
 - The offline service worker stays off in the app (it only registers on github.io); the app already holds its files.
 - Not yet done: App Store / Play Store listing, signing, study reminders. Backup download inside the iOS app is untested.
+
+## v41: Renamed to Nimbus, app builds on GitHub
+
+- The app is now just **Nimbus** (page title, header, home-screen and app name).
+- **Android:** GitHub Actions builds a debug-signed APK on every push and publishes it on the `android-latest` release. First build passed on Dec 7, 2026 (5.9 MB).
+- **iPhone:** GitHub Actions archives on a hosted Mac and uploads to TestFlight with an App Store Connect API key. Waits on Dajoni's Apple Developer Program membership; skips cleanly until the secrets exist.
+- **Next packs (planned):** AWS Certified Cloud Practitioner (CLF-C02: Cloud Concepts 24%, Security and Compliance 30%, Cloud Technology and Services 34%, Billing, Pricing and Support 12%) and Cisco CCNA 200-301 **v2.0** (v1.1's last test date is Feb 2, 2027). Each built from the official outline and checked against vendor docs, like the AZ-104 and SC-500 packs.
 
 ## Out of scope
 

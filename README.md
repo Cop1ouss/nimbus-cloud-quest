@@ -53,6 +53,10 @@ Each command rebuilds `index.html`, copies it into `www/`, syncs it into `ios/` 
 
 The app keeps its own progress, separate from Safari and the Claude artifact.
 
+**Built on GitHub, no Mac needed:**
+- **Android:** every push to `main` builds `Nimbus.apk` and posts it on the [android-latest release](https://github.com/Cop1ouss/nimbus-cloud-quest/releases/tag/android-latest). Open it on an Android phone to install.
+- **iPhone (TestFlight):** `.github/workflows/ios.yml` archives the app on a GitHub-hosted Mac and uploads it to TestFlight. It stays off until four repository secrets exist: `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8` (an Apple Developer Program membership and an App Store Connect API key). Create the app record in App Store Connect with bundle ID `io.github.cop1ouss.nimbus` first.
+
 ## Data & privacy
 
 Progress is stored in your browser's `localStorage` on each device. Nothing is sent to a server, and nothing is stored in this repo. To move progress between devices, use **Profile → Tools → Back up progress**, then **Restore backup** on the other device.
