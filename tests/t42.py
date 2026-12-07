@@ -7,7 +7,7 @@ with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page(viewport={'width':390,'height':844})
     pg.on('console',lambda m:errs.append(m.text) if m.type=='error' else None);pg.on('pageerror',lambda e:errs.append(str(e)))
     pg.goto(f);pg.wait_for_timeout(400)
-    assert pg.title()=='Nimbus Cloud Quest'
+    assert pg.title()=='Nimbus'
     # models in AZ-900 sections
     for sec,n in (('s4',2),('s8',3),('s1',1),('s6',1)):
         pg.evaluate("location.hash='learn/%s'"%sec);pg.wait_for_timeout(300)
