@@ -16,9 +16,9 @@ jobs:
     steps:
       - if: env.HAS_KEYS != 'true'
         run: echo "::notice::Apple secrets not set yet; skipping the iPhone build. See the comments at the top of ios.yml."
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: env.HAS_KEYS == 'true'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         if: env.HAS_KEYS == 'true'
         with: { node-version: 22, cache: npm }
       - if: env.HAS_KEYS == 'true'
